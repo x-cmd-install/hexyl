@@ -10,19 +10,6 @@
     - MIT
     - X11
     - X11-distribute-modifications-variant
-- repo: alpine_3_17
-  subrepo: community
-  srcname: hexyl
-  binname: hexyl
-  visiblename: hexyl
-  version: 0.10.0
-  origversion: 0.10.0-r0
-  status: outdated
-  summary: Command-line hex viewer with colored output
-  maintainers:
-    - michal@polanski.me
-  licenses:
-    - Apache-2.0 OR MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: hexyl
@@ -102,6 +89,19 @@
   licenses:
     - MIT OR Apache-2.0
 - repo: alpine_3_24
+  subrepo: community
+  srcname: hexyl
+  binname: hexyl
+  visiblename: hexyl
+  version: 0.17.0
+  origversion: 0.17.0-r0
+  status: newest
+  summary: Command-line hex viewer with colored output
+  maintainers:
+    - michal@polanski.me
+  licenses:
+    - MIT OR Apache-2.0
+- repo: alpine_3_25
   subrepo: community
   srcname: hexyl
   binname: hexyl
@@ -317,37 +317,7 @@
     - wolfgang@silbermayr.at
   categories:
     - misc
-- repo: pkgsrc_current
-  srcname: sysutils/hexyl
-  binname: hexyl
-  visiblename: sysutils/hexyl
-  version: 0.17.0
-  origversion: null
-  status: newest
-  summary: Command-line hex viewer
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - sysutils
-- repo: fedora_39
-  subrepo: release
-  srcname: rust-hexyl
-  binnames:
-    - hexyl
-    - rust-hexyl-devel
-    - rust-hexyl+default-devel
-    - rust-hexyl-debuginfo
-    - rust-hexyl-debugsource
-  visiblename: rust-hexyl
-  version: 0.13.1
-  origversion: 0.13.1-1.fc39
-  status: legacy
-  summary: Command-line hex viewer
-  licenses:
-    - MIT OR Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
+- repo: fedora_40
   subrepo: updates
   srcname: rust-hexyl
   binnames:
@@ -358,7 +328,7 @@
     - rust-hexyl-debugsource
   visiblename: rust-hexyl
   version: 0.14.0
-  origversion: 0.14.0-3.fc39
+  origversion: 0.14.0-3.fc40
   status: outdated
   summary: Command-line hex viewer
   licenses:
@@ -377,24 +347,6 @@
   visiblename: rust-hexyl
   version: 0.14.0
   origversion: 0.14.0-2.fc40
-  status: outdated
-  summary: Command-line hex viewer
-  licenses:
-    - MIT OR Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: updates
-  srcname: rust-hexyl
-  binnames:
-    - hexyl
-    - rust-hexyl-devel
-    - rust-hexyl+default-devel
-    - rust-hexyl-debuginfo
-    - rust-hexyl-debugsource
-  visiblename: rust-hexyl
-  version: 0.14.0
-  origversion: 0.14.0-3.fc40
   status: outdated
   summary: Command-line hex viewer
   licenses:
@@ -509,21 +461,6 @@
     - MIT OR Apache-2.0
   categories:
     - Unspecified
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: rust-hexyl
-  binnames:
-    - hexyl
-    - librust-hexyl-dev
-  visiblename: rust-hexyl
-  version: 0.8.0
-  origversion: 0.8.0-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - wolfgang@silbermayr.at
-  categories:
-    - utils
 - repo: freebsd
   srcname: sysutils/hexyl
   binname: hexyl
@@ -536,34 +473,6 @@
     - bofh@freebsd.org
   categories:
     - sysutils
-- repo: nix_stable_24_05
-  srcname: hexyl
-  visiblename: hexyl
-  version: 0.14.0
-  origversion: null
-  status: outdated
-  summary: A command-line hex viewer
-  maintainers:
-    - dywedir@gra.red
-    - figsoda@pm.me
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: nix_stable_24_11
-  srcname: hexyl
-  visiblename: hexyl
-  version: 0.15.0
-  origversion: null
-  status: outdated
-  summary: Command-line hex viewer
-  maintainers:
-    - dywedir@gra.red
-    - figsoda@pm.me
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - Apache-2.0
-    - MIT
 - repo: gentoo_ovl_guru
   srcname: sys-apps/hexyl
   visiblename: sys-apps/hexyl
@@ -623,6 +532,32 @@
   status: outdated
   maintainers:
     - dilyn.corner@tutanota.com
+- repo: nix_stable_25_11
+  srcname: hexyl
+  visiblename: hexyl
+  version: 0.16.0
+  origversion: null
+  status: outdated
+  summary: Command-line hex viewer
+  maintainers:
+    - dywedir@gra.red
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_26_05
+  srcname: hexyl
+  visiblename: hexyl
+  version: 0.17.0
+  origversion: null
+  status: newest
+  summary: Command-line hex viewer
+  maintainers:
+    - dywedir@gra.red
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: liguros_stable
   srcname: sys-apps/hexyl
   visiblename: sys-apps/hexyl
@@ -649,21 +584,6 @@
     - '|| ( Apache-2.0 MIT ) Apache-2.0 ISC MIT Unicode-DFS-2016 ZLIB'
   categories:
     - sys-apps
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: rust-hexyl
-  binnames:
-    - hexyl
-    - librust-hexyl-dev
-  visiblename: rust-hexyl
-  version: 0.8.0
-  origversion: 0.8.0-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - wolfgang@silbermayr.at
-  categories:
-    - utils
 - repo: macports
   srcname: sysutils/hexyl
   binname: hexyl
@@ -744,6 +664,34 @@
   summary: A command-line hex viewer (mingw-w64)
   licenses:
     - spdx:Apache-2.0 OR MIT
+- repo: nix_stable_24_05
+  srcname: hexyl
+  visiblename: hexyl
+  version: 0.14.0
+  origversion: null
+  status: outdated
+  summary: A command-line hex viewer
+  maintainers:
+    - dywedir@gra.red
+    - figsoda@pm.me
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: nix_stable_24_11
+  srcname: hexyl
+  visiblename: hexyl
+  version: 0.15.0
+  origversion: null
+  status: outdated
+  summary: Command-line hex viewer
+  maintainers:
+    - dywedir@gra.red
+    - figsoda@pm.me
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: nix_stable_25_05
   srcname: hexyl
   visiblename: hexyl
@@ -758,20 +706,7 @@
   licenses:
     - Apache-2.0
     - MIT
-- repo: nix_stable_25_11
-  srcname: hexyl
-  visiblename: hexyl
-  version: 0.16.0
-  origversion: null
-  status: outdated
-  summary: Command-line hex viewer
-  maintainers:
-    - dywedir@gra.red
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: nix_stable_26_05
+- repo: nix_stable_26_11
   srcname: hexyl
   visiblename: hexyl
   version: 0.17.0
@@ -781,9 +716,6 @@
   maintainers:
     - dywedir@gra.red
     - sandro.jaeckel@gmail.com
-  licenses:
-    - Apache-2.0
-    - MIT
 - repo: nix_unstable
   srcname: hexyl
   visiblename: hexyl
@@ -794,51 +726,6 @@
   maintainers:
     - dywedir@gra.red
     - sandro.jaeckel@gmail.com
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: rust-hexyl
-  binnames:
-    - librust-hexyl-dev
-    - hexyl
-  visiblename: rust-hexyl
-  version: 0.8.0
-  origversion: 0.8.0-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - wolfgang@silbermayr.at
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: rust-hexyl
-  binnames:
-    - librust-hexyl-dev
-    - hexyl
-  visiblename: rust-hexyl
-  version: 0.8.0
-  origversion: 0.8.0-2
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - wolfgang@silbermayr.at
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: rust-hexyl
-  binnames:
-    - librust-hexyl-dev
-    - hexyl
-  visiblename: rust-hexyl
-  version: 0.16.0
-  origversion: 0.16.0+ds-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - wolfgang@silbermayr.at
-  categories:
-    - misc
 - repo: openbsd
   srcname: textproc/hexyl
   binname: hexyl
@@ -951,18 +838,6 @@
     - Apache-2.0 OR MIT
   categories:
     - Development/Tools/Other
-- repo: parabola
-  subrepo: extra
-  srcname: hexyl
-  binname: hexyl
-  visiblename: hexyl
-  version: 0.17.0
-  origversion: 0.17.0-2
-  status: newest
-  summary: Colored command-line hex viewer
-  licenses:
-    - Apache-2.0
-    - MIT
 - repo: pardus_21
   subrepo: main
   srcname: rust-hexyl
@@ -979,7 +854,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: rust-hexyl
   binnames:
     - librust-hexyl-dev
@@ -994,7 +869,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: rust-hexyl
   binnames:
     - librust-hexyl-dev
@@ -1032,6 +907,93 @@
     - pkgsrc-users@netbsd.org
   categories:
     - sysutils
+- repo: pkgsrc_current
+  srcname: sysutils/hexyl
+  binname: hexyl
+  visiblename: sysutils/hexyl
+  version: 0.17.0
+  origversion: null
+  status: newest
+  summary: Command-line hex viewer
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - sysutils
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: rust-hexyl
+  binnames:
+    - hexyl
+    - librust-hexyl-dev
+  visiblename: rust-hexyl
+  version: 0.8.0
+  origversion: 0.8.0-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - wolfgang@silbermayr.at
+  categories:
+    - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: rust-hexyl
+  binnames:
+    - hexyl
+    - librust-hexyl-dev
+  visiblename: rust-hexyl
+  version: 0.8.0
+  origversion: 0.8.0-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - wolfgang@silbermayr.at
+  categories:
+    - utils
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: rust-hexyl
+  binnames:
+    - librust-hexyl-dev
+    - hexyl
+  visiblename: rust-hexyl
+  version: 0.8.0
+  origversion: 0.8.0-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - wolfgang@silbermayr.at
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: rust-hexyl
+  binnames:
+    - librust-hexyl-dev
+    - hexyl
+  visiblename: rust-hexyl
+  version: 0.8.0
+  origversion: 0.8.0-2
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - wolfgang@silbermayr.at
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: rust-hexyl
+  binnames:
+    - librust-hexyl-dev
+    - hexyl
+  visiblename: rust-hexyl
+  version: 0.16.0
+  origversion: 0.16.0+ds-1
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - wolfgang@silbermayr.at
+  categories:
+    - misc
 - repo: scoop
   subrepo: main
   binname: hexyl
