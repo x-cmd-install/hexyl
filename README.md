@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,460 · **Forks**: 405 · **Open issues**: 126 · **Contributors**: 57
+- **Stars**: 10,468 · **Forks**: 405 · **Open issues**: 126 · **Contributors**: 57
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 8 | 0 | 2 | 0 |
-| last180d | 2026-06-15 | 0 | 0 | 15 | 0 | 3 | 0 |
-| 360d | 2025-12-17 | 1 | 2 | 21 | 2 | 8 | 7 |
-| last720d | 2024-12-22 | 2 | 11 | 22 | 8 | 10 | 35 |
+| 30d | 2026-11-13 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 4 | 0 | 1 | 0 |
+| 90d | 2026-09-14 | 0 | 0 | 8 | 0 | 2 | 0 |
+| last180d | 2026-06-16 | 0 | 0 | 15 | 0 | 3 | 0 |
+| 360d | 2025-12-18 | 1 | 2 | 21 | 1 | 8 | 7 |
+| last720d | 2024-12-23 | 2 | 11 | 22 | 8 | 10 | 35 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for hexyl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:00:04Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:47:23Z._
